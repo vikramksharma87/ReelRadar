@@ -1,40 +1,40 @@
 {
- "generatedAt": "2026-11-27T12:50:27.087Z",
- "pick": "You Can See Everything",
+ "generatedAt": "2026-12-04T13:47:46.223Z",
+ "pick": "The Hunger Games: Sunrise on the Reaping",
  "theatres": [
   {
-   "title": "Hope",
-   "genre": "Science Fiction / Mystery",
-   "language": "Korean",
-   "released": "2026-10-23",
-   "review": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on…",
-   "rating": 6.9,
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "genre": "Science Fiction / Action",
+   "language": "English",
+   "released": "2026-11-20",
+   "review": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger…",
+   "rating": 7.7,
    "scores": [
     {
      "source": "TMDB",
-     "score": "6.9/10"
+     "score": "7.7/10"
     }
    ],
-   "votes": 792,
-   "verdict": "Worth a watch",
-   "poster": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-   "isNew": false,
+   "votes": 556,
+   "verdict": "Must watch",
+   "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "isNew": true,
    "kind": "movie",
-   "tmdbId": 1058424,
+   "tmdbId": 1300968,
    "platform": "Theatres",
-   "cert": "A",
-   "trailer": "https://www.youtube.com/watch?v=OFaJzL83y0Q",
+   "cert": "U/A 16+",
+   "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
    "providers": [],
    "cast": [
-    "Hwang Jung-min",
-    "Zo In-sung",
-    "Hoyeon",
-    "Alicia Vikander"
+    "Joseph Zada",
+    "Jesse Plemons",
+    "Mckenna Grace",
+    "Ralph Fiennes"
    ],
-   "director": "Na Hong-jin",
-   "runtime": 157,
-   "backdrop": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-   "fullReview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions."
+   "director": "Francis Lawrence",
+   "runtime": 159,
+   "backdrop": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+   "fullReview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
   },
   {
    "title": "You Can See Everything",
@@ -42,17 +42,17 @@
    "language": "English",
    "released": "2026-11-26",
    "review": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What…",
-   "rating": 8.6,
+   "rating": 8.4,
    "scores": [
     {
      "source": "TMDB",
-     "score": "8.6/10"
+     "score": "8.4/10"
     }
    ],
-   "votes": 227,
+   "votes": 371,
    "verdict": "Must watch",
-   "poster": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-   "isNew": true,
+   "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "isNew": false,
    "kind": "movie",
    "tmdbId": 1765072,
    "platform": "Theatres",
@@ -76,14 +76,14 @@
    "language": "English",
    "released": "2026-11-11",
    "review": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation…",
-   "rating": 8.9,
+   "rating": 8.5,
    "scores": [
     {
      "source": "TMDB",
-     "score": "8.9/10"
+     "score": "8.5/10"
     }
    ],
-   "votes": 35,
+   "votes": 47,
    "verdict": "Must watch",
    "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
    "isNew": false,
@@ -101,23 +101,23 @@
    ],
    "director": "William Eubank",
    "runtime": 90,
-   "backdrop": "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
    "fullReview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming."
   },
   {
    "title": "Ramayana: Rise of a Legend",
-   "genre": "Fantasy / Action",
+   "genre": "Action / Adventure",
    "language": "Hindi",
    "released": "2026-11-05",
    "review": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty…",
-   "rating": 7.5,
+   "rating": 7.4,
    "scores": [
     {
      "source": "TMDB",
-     "score": "7.5/10"
+     "score": "7.4/10"
     }
    ],
-   "votes": 77,
+   "votes": 81,
    "verdict": "Worth a watch",
    "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
    "isNew": false,
@@ -134,82 +134,46 @@
     "Ravi Dubey"
    ],
    "director": "Nitesh Tiwari",
-   "runtime": 195,
+   "runtime": 193,
    "backdrop": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
    "fullReview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
   },
   {
-   "title": "Godzilla Minus Zero",
-   "genre": "Science Fiction / Horror",
-   "language": "Japanese",
-   "released": "2026-11-20",
-   "review": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve…",
-   "rating": 7.6,
+   "title": "Focker In-Law",
+   "genre": "Comedy / Romance",
+   "language": "English",
+   "released": "2026-11-27",
+   "review": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock,…",
+   "rating": 7.2,
    "scores": [
     {
      "source": "TMDB",
-     "score": "7.6/10"
+     "score": "7.2/10"
     }
    ],
-   "votes": 313,
-   "verdict": "Must watch",
-   "poster": "https://image.tmdb.org/t/p/w342/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-   "isNew": false,
+   "votes": 85,
+   "verdict": "Worth a watch",
+   "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+   "isNew": true,
    "kind": "movie",
-   "tmdbId": 1381071,
+   "tmdbId": 1400336,
    "platform": "Theatres",
-   "cert": "U/A 16+",
-   "trailer": "https://www.youtube.com/watch?v=Pu0pH5BuCPM",
+   "cert": "A",
+   "trailer": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
    "providers": [],
    "cast": [
-    "Ryunosuke Kamiki",
-    "Minami Hamabe",
-    "Hidetaka Yoshioka",
-    "Min Tanaka"
+    "Ben Stiller",
+    "Robert De Niro",
+    "Ariana Grande",
+    "Skyler Gisondo"
    ],
-   "director": "Takashi Yamazaki",
-   "runtime": 135,
-   "backdrop": "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-   "fullReview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here."
+   "director": "John Hamburg",
+   "runtime": 105,
+   "backdrop": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+   "fullReview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party."
   }
  ],
  "ott": [
-  {
-   "title": "MobLand",
-   "genre": "Crime / Drama",
-   "language": "English",
-   "released": "2025-03-30",
-   "review": "Two mob families clash in a war that threatens to topple empires and lives.",
-   "rating": 8.7,
-   "scores": [
-    {
-     "source": "TMDB",
-     "score": "8.7/10"
-    }
-   ],
-   "votes": 1319,
-   "verdict": "Must watch",
-   "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-   "isNew": false,
-   "kind": "tv",
-   "tmdbId": 247718,
-   "cert": "A",
-   "trailer": "https://www.youtube.com/watch?v=qKGgw7Ob5f4",
-   "providers": [
-    "JioHotstar"
-   ],
-   "cast": [
-    "Tom Hardy",
-    "Pierce Brosnan",
-    "Paddy Considine",
-    "Joanne Froggatt"
-   ],
-   "director": "Ronan Bennett",
-   "runtime": null,
-   "backdrop": "https://image.tmdb.org/t/p/w780/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-   "fullReview": "Two mob families clash in a war that threatens to topple empires and lives.",
-   "platform": "JioHotstar"
-  },
   {
    "title": "The Lord of the Rings: The Rings of Power",
    "genre": "Action & Adventure / Sci-Fi & Fantasy",
@@ -223,7 +187,7 @@
      "score": "7.2/10"
     }
    ],
-   "votes": 4155,
+   "votes": 4189,
    "verdict": "Worth a watch",
    "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
    "isNew": false,
@@ -248,22 +212,58 @@
    "platform": "Amazon Prime Video"
   },
   {
+   "title": "MobLand",
+   "genre": "Crime / Drama",
+   "language": "English",
+   "released": "2025-03-30",
+   "review": "Two mob families clash in a war that threatens to topple empires and lives.",
+   "rating": 8.7,
+   "scores": [
+    {
+     "source": "TMDB",
+     "score": "8.7/10"
+    }
+   ],
+   "votes": 1347,
+   "verdict": "Must watch",
+   "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+   "isNew": false,
+   "kind": "tv",
+   "tmdbId": 247718,
+   "cert": "A",
+   "trailer": "https://www.youtube.com/watch?v=qKGgw7Ob5f4",
+   "providers": [
+    "JioHotstar"
+   ],
+   "cast": [
+    "Tom Hardy",
+    "Pierce Brosnan",
+    "Paddy Considine",
+    "Joanne Froggatt"
+   ],
+   "director": "Ronan Bennett",
+   "runtime": null,
+   "backdrop": "https://image.tmdb.org/t/p/w780/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+   "fullReview": "Two mob families clash in a war that threatens to topple empires and lives.",
+   "platform": "JioHotstar"
+  },
+  {
    "title": "Spider-Man: Brand New Day",
    "genre": "Science Fiction / Action",
    "language": "English",
    "released": "2026-07-29",
    "review": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in…",
-   "rating": 8.5,
+   "rating": 8.4,
    "scores": [
     {
      "source": "TMDB",
-     "score": "8.5/10"
+     "score": "8.4/10"
     }
    ],
-   "votes": 7141,
+   "votes": 7325,
    "verdict": "Must watch",
    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-   "isNew": true,
+   "isNew": false,
    "kind": "movie",
    "tmdbId": 969681,
    "cert": "U/A 13+",
@@ -284,6 +284,45 @@
    "platform": "Netflix"
   },
   {
+   "title": "One Piece",
+   "genre": "Action & Adventure / Comedy",
+   "language": "Japanese",
+   "released": "1999-10-20",
+   "review": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One…",
+   "rating": 8.8,
+   "scores": [
+    {
+     "source": "TMDB",
+     "score": "8.8/10"
+    }
+   ],
+   "votes": 5677,
+   "verdict": "Must watch",
+   "poster": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+   "isNew": false,
+   "kind": "tv",
+   "tmdbId": 37854,
+   "cert": "U/A 16+",
+   "trailer": "https://www.youtube.com/watch?v=1KMcoJBMWE4",
+   "providers": [
+    "Crunchyroll",
+    "Sony Liv",
+    "Crunchyroll Amazon Channel",
+    "Animax Amazon Channel"
+   ],
+   "cast": [
+    "Mayumi Tanaka",
+    "Kazuya Nakai",
+    "Akemi Okamura",
+    "Kappei Yamaguchi"
+   ],
+   "director": null,
+   "runtime": 24,
+   "backdrop": "https://image.tmdb.org/t/p/w780/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+   "fullReview": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
+   "platform": "Crunchyroll"
+  },
+  {
    "title": "Tulsa King",
    "genre": "Crime / Drama",
    "language": "English",
@@ -296,7 +335,7 @@
      "score": "8.3/10"
     }
    ],
-   "votes": 2981,
+   "votes": 2989,
    "verdict": "Must watch",
    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
    "isNew": false,
@@ -315,47 +354,46 @@
    ],
    "director": "Taylor Sheridan",
    "runtime": null,
-   "backdrop": "https://image.tmdb.org/t/p/w780/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
    "fullReview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
    "platform": "JioHotstar"
   },
   {
-   "title": "One Piece",
-   "genre": "Action & Adventure / Comedy",
-   "language": "Japanese",
-   "released": "1999-10-20",
-   "review": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One…",
-   "rating": 8.8,
+   "title": "The Man with the Bag",
+   "genre": "Family / Comedy",
+   "language": "English",
+   "released": "2026-12-02",
+   "review": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa…",
+   "rating": 6.2,
    "scores": [
     {
      "source": "TMDB",
-     "score": "8.8/10"
+     "score": "6.2/10"
     }
    ],
-   "votes": 5672,
-   "verdict": "Must watch",
-   "poster": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
-   "isNew": false,
-   "kind": "tv",
-   "tmdbId": 37854,
-   "cert": "U/A 16+",
-   "trailer": "https://www.youtube.com/watch?v=1KMcoJBMWE4",
+   "votes": 95,
+   "verdict": "Decent one-time watch",
+   "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+   "isNew": true,
+   "kind": "movie",
+   "tmdbId": 1137888,
+   "cert": null,
+   "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
    "providers": [
-    "Crunchyroll",
-    "Sony Liv",
-    "Crunchyroll Amazon Channel"
+    "Amazon Prime Video",
+    "Amazon Prime Video with Ads"
    ],
    "cast": [
-    "Mayumi Tanaka",
-    "Kazuya Nakai",
-    "Akemi Okamura",
-    "Kappei Yamaguchi"
+    "Alan Ritchson",
+    "Arnold Schwarzenegger",
+    "Awkwafina",
+    "Michael Cyril Creighton"
    ],
-   "director": null,
-   "runtime": 24,
-   "backdrop": "https://image.tmdb.org/t/p/w780/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
-   "fullReview": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
-   "platform": "Crunchyroll"
+   "director": "Adam Shankman",
+   "runtime": 114,
+   "backdrop": "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+   "fullReview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+   "platform": "Amazon Prime Video"
   },
   {
    "title": "Blade Runner 2099",
@@ -363,17 +401,17 @@
    "language": "English",
    "released": "2026-11-24",
    "review": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on…",
-   "rating": 5.3,
+   "rating": 6.2,
    "scores": [
     {
      "source": "TMDB",
-     "score": "5.3/10"
+     "score": "6.2/10"
     }
    ],
-   "votes": 56,
-   "verdict": "Skip unless curious",
+   "votes": 137,
+   "verdict": "Decent one-time watch",
    "poster": "https://image.tmdb.org/t/p/w342/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-   "isNew": true,
+   "isNew": false,
    "kind": "tv",
    "tmdbId": 171802,
    "cert": null,
@@ -390,7 +428,7 @@
    ],
    "director": "Silka Luisa",
    "runtime": null,
-   "backdrop": "https://image.tmdb.org/t/p/w780/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
    "fullReview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
    "platform": "Amazon Prime Video"
   },
@@ -407,10 +445,10 @@
      "score": "8.6/10"
     }
    ],
-   "votes": 1714,
+   "votes": 1722,
    "verdict": "Must watch",
    "poster": "https://image.tmdb.org/t/p/w342/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
-   "isNew": true,
+   "isNew": false,
    "kind": "tv",
    "tmdbId": 45790,
    "cert": "A",
@@ -434,178 +472,143 @@
    "platform": "Netflix"
   },
   {
-   "title": "Guarding Stars",
-   "genre": "Romance / Comedy",
+   "title": "Trinity",
+   "genre": "War & Politics / Drama",
    "language": "English",
-   "released": "2026-11-18",
-   "review": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more…",
-   "rating": 6.8,
+   "released": "2026-12-01",
+   "review": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+   "rating": 5.9,
    "scores": [
     {
      "source": "TMDB",
-     "score": "6.8/10"
+     "score": "5.9/10"
     }
    ],
-   "votes": 141,
-   "verdict": "Worth a watch",
-   "poster": "https://image.tmdb.org/t/p/w342/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+   "votes": 37,
+   "verdict": "Decent one-time watch",
+   "poster": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
    "isNew": true,
-   "kind": "movie",
-   "tmdbId": 1551025,
-   "cert": null,
-   "trailer": "https://www.youtube.com/watch?v=mFvtVPMa5ak",
-   "providers": [
-    "Netflix"
-   ],
-   "cast": [
-    "Leighton Meester",
-    "Jared Padalecki",
-    "Andie MacDowell",
-    "Noah LaLonde"
-   ],
-   "director": "Elizabeth Allen Rosenbaum",
-   "runtime": 109,
-   "backdrop": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-   "fullReview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-   "platform": "Netflix"
-  },
-  {
-   "title": "The Body",
-   "genre": "Mystery / Drama",
-   "language": "English",
-   "released": "2026-11-11",
-   "review": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-   "rating": 8,
-   "scores": [
-    {
-     "source": "TMDB",
-     "score": "8.0/10"
-    }
-   ],
-   "votes": 151,
-   "verdict": "Must watch",
-   "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-   "isNew": false,
    "kind": "tv",
-   "tmdbId": 291507,
-   "cert": "A",
-   "trailer": "https://www.youtube.com/watch?v=wl7uj7n7DoY",
+   "tmdbId": 294607,
+   "cert": "U/A 16+",
+   "trailer": "https://www.youtube.com/watch?v=oMeVvhr7GZw",
    "providers": [
     "Netflix"
    ],
    "cast": [
-    "Kristina Bogic",
-    "Geena Meszaros",
-    "Sara Boustany",
-    "Nnamdi Asomugha"
+    "Gugu Mbatha-Raw",
+    "Richard Madden",
+    "J. D. Pardo",
+    "Marcia Gay Harden"
    ],
-   "director": "Quinn Shephard",
+   "director": "Jed Mercurio",
    "runtime": null,
-   "backdrop": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-   "fullReview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+   "backdrop": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+   "fullReview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
    "platform": "Netflix"
   },
   {
-   "title": "Steps",
-   "genre": "Animation / Family",
+   "title": "Percy Jackson and the Olympians",
+   "genre": "Action & Adventure / Sci-Fi & Fantasy",
    "language": "English",
-   "released": "2026-11-20",
-   "review": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team…",
-   "rating": 7,
+   "released": "2023-12-19",
+   "review": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out…",
+   "rating": 7.3,
    "scores": [
     {
      "source": "TMDB",
-     "score": "7.0/10"
+     "score": "7.3/10"
     }
    ],
-   "votes": 114,
+   "votes": 895,
    "verdict": "Worth a watch",
-   "poster": "https://image.tmdb.org/t/p/w342/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
    "isNew": true,
-   "kind": "movie",
-   "tmdbId": 1595124,
+   "kind": "tv",
+   "tmdbId": 103540,
    "cert": null,
-   "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
+   "trailer": "https://www.youtube.com/watch?v=yT1ng2tiwLA",
    "providers": [
-    "Netflix"
+    "JioHotstar",
+    "VI movies and tv"
    ],
    "cast": [
-    "Ali Wong",
-    "Amanda Seyfried",
-    "Stephanie Hsu",
-    "Nikki Glaser"
+    "Walker Scobell",
+    "Leah Sava Jeffries",
+    "Aryan Simhadri",
+    "Charlie Bushnell"
    ],
-   "director": "Alyce Tzue",
-   "runtime": 107,
-   "backdrop": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-   "fullReview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
-   "platform": "Netflix"
+   "director": "Rick Riordan",
+   "runtime": null,
+   "backdrop": "https://image.tmdb.org/t/p/w780/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+   "fullReview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+   "platform": "JioHotstar"
   }
  ],
  "comingSoon": [
   {
-   "title": "Mayan - Chapter 1",
-   "released": "2026-12-03",
-   "genre": "Mystery / Thriller",
+   "title": "Club Kid",
+   "released": "2026-12-11",
+   "genre": "Comedy / Drama",
+   "language": "English",
+   "review": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son…",
+   "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
+  },
+  {
+   "title": "Irandu Vaanam",
+   "released": "2026-12-11",
+   "genre": "Romance / Fantasy",
+   "language": "Tamil",
+   "review": "",
+   "poster": "https://image.tmdb.org/t/p/w342/7G71CQINlT9lFlT9xxTrwdqnUfs.jpg"
+  },
+  {
+   "title": "Paathira Kurukkan",
+   "released": "2026-12-11",
+   "genre": "Comedy / Drama",
    "language": "Malayalam",
-   "review": "A police officer investigates mysteries involving centuries-old secret rituals and occult practices in Kerala and…",
-   "poster": "https://image.tmdb.org/t/p/w342/u5zYKMBaL2PG1mESJDJuoGVxkXB.jpg"
+   "review": "When a bizarre crisis traps two police officers, a Hindu monk, and a traditional Muslim man together, their unlikely…",
+   "poster": "https://image.tmdb.org/t/p/w342/tru2W9xDeHLejVNRCwoLv1Umw38.jpg"
   },
   {
-   "title": "Bokshi",
-   "released": "2026-12-04",
-   "genre": "Horror / Drama",
+   "title": "Idupu Kayitham",
+   "released": "2026-12-11",
+   "genre": "Romance / Comedy",
+   "language": "Telugu",
+   "review": "",
+   "poster": "https://image.tmdb.org/t/p/w342/Q60YgcCSgXy9BIuk6GSpbNBIcc.jpg"
+  },
+  {
+   "title": "Mr & Mrs Grey",
+   "released": "2026-12-11",
+   "genre": "Drama / Mystery",
    "language": "Hindi",
-   "review": "Anahita, traumatised by the brutal disappearance of her mother, finds comfort in Shalini, her history teacher. On an…",
-   "poster": "https://image.tmdb.org/t/p/w342/iHYu4aCDIjnt6aa5WmKZvmDPJvh.jpg"
+   "review": "Beneath the surface of Chahat and Manav’s marriage lies a world of desire, obsession and secrets. As love turns into a…",
+   "poster": "https://image.tmdb.org/t/p/w342/cQH3XPV97MLdJ5oEmWFW66zCJMp.jpg"
   },
   {
-   "title": "Maatrubhumi:  May War Rest in Peace",
-   "released": "2026-12-04",
-   "genre": "Action / Drama",
-   "language": "Hindi",
-   "review": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on June 15, 2020 when…",
-   "poster": "https://image.tmdb.org/t/p/w342/si4RdbdCGZSy39N2EzN8dabszim.jpg"
-  },
-  {
-   "title": "Hello Kadhal",
-   "released": "2026-12-04",
+   "title": "Mr. Bhaarath",
+   "released": "2026-12-11",
    "genre": "Romance / Comedy",
    "language": "Tamil",
-   "review": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey…",
-   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg"
+   "review": "Two siblings share a unique bond where, according to their zodiac signs, any good fortune experienced by one is…",
+   "poster": "https://image.tmdb.org/t/p/w342/dtCv7ukIeiein6GKpIVjSzn6qA5.jpg"
   },
   {
-   "title": "Vrushakarma",
-   "released": "2026-12-04",
-   "genre": "Fantasy / Thriller",
-   "language": "Telugu",
-   "review": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed…",
-   "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg"
+   "title": "Avengers: Doomsday",
+   "released": "2026-12-17",
+   "genre": "Science Fiction / Action",
+   "language": "English",
+   "review": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike…",
+   "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
   },
   {
-   "title": "Eetha",
-   "released": "2026-12-04",
-   "genre": "Drama",
-   "language": "Hindi",
-   "review": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of…",
-   "poster": "https://image.tmdb.org/t/p/w342/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg"
-  },
-  {
-   "title": "Alias Rukmini",
-   "released": "2026-12-04",
-   "genre": "Romance / Drama",
-   "language": "Telugu",
-   "review": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true…",
-   "poster": "https://image.tmdb.org/t/p/w342/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg"
-  },
-  {
-   "title": "Train",
-   "released": "2026-12-04",
-   "genre": "Thriller / Drama",
-   "language": "Tamil",
-   "review": "A routine train journey takes a terrifying turn when unexpected events plunge passengers into a dangerous situation.",
-   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg"
+   "title": "Dune: Part Three",
+   "released": "2026-12-18",
+   "genre": "Science Fiction / Adventure",
+   "language": "English",
+   "review": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the…",
+   "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
   }
  ]
 }
